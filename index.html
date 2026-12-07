@@ -327,8 +327,8 @@ body.na-meta .tm-neve { background: #b9c9d9; }
 // METAS: primária, secundária e terciária, em ordem. O painel mostra sempre a próxima meta ainda não batida
 // e um selo para cada meta já batida. As metas seguintes ficam escondidas até chegar a vez delas.
 var METAS    = [170000.00, 200000.00, 210000.00];
-var VENDIDO  = 6094.15;
-var UPDATED  = "02/12/2026 às 09:18";
+var VENDIDO  = 5240.07;
+var UPDATED  = "07/12/2026 às 14:28";
 // ============================================================
 
 // Quantas metas um valor já bateu (0 a 3)
@@ -339,7 +339,7 @@ var META  = METAS[Math.min(NIVEL, METAS.length - 1)];
 
 // ===== RANKING DO CRUZEIRO (atualizar a cada apuração) =====
 // Data da apuração. Mudou a data ou mudou quem está nas cabines = a TV mostra a animação do cruzeiro.
-var CRUZEIRO_APURACAO = "02/12/2026";
+var CRUZEIRO_APURACAO = "07/12/2026";
 // Último dia da campanha (contagem regressiva de dias)
 var CRUZEIRO_FIM = "31/12/2026";
 // Em cada categoria, a fila em ordem de colocação.
@@ -349,15 +349,15 @@ var CRUZEIRO = [
   { categoria: "TEC Group", cabines: 2, fila: [
     ["Gabriela", "cabine"], ["Agdha", "cabine"], ["Henrique", "ja"], ["Thalita", "ja"], ["Maynara", "ja"] ] },
   { categoria: "Alice", cabines: 1, fila: [
-    ["Andreia", "fora"], ["Thalita", "cabine"], ["Lucas", "ja"], ["Henrique", "ja"], ["Verônica", "fila"] ] },
+    ["Andreia", "fora"], ["Henrique", "ja"], ["Thalita", "cabine"], ["Lucas", "ja"], ["Verônica", "fila"] ] },
   { categoria: "MedSênior", cabines: 1, fila: [
-    ["Lucas", "ja"], ["Andreia", "fora"], ["Henrique", "ja"], ["Gabriela", "ja"], ["Vitória", "cabine"], ["Alisson", "fila"] ] },
+    ["Lucas", "ja"], ["Andreia", "fora"], ["Henrique", "ja"], ["Agdha", "ja"], ["Gabriela", "ja"], ["Vitória", "cabine"], ["Alisson", "fila"] ] },
   { categoria: "Amil + Supermed Amil", cabines: 1, fila: [
-    ["Lucas", "cabine"], ["Thalita", "ja"], ["Andreia", "fora"], ["Agdha", "ja"], ["Gabriela", "ja"] ] },
+    ["Lucas", "cabine"], ["Andreia", "fora"], ["Thalita", "ja"], ["Gabriela", "ja"], ["Agdha", "ja"] ] },
   { categoria: "Affinity", cabines: 1, fila: [
     ["Andreia", "fora"], ["Henrique", "cabine"], ["Vitória", "ja"], ["Gabriela", "ja"], ["Thalita", "ja"] ] },
   { categoria: "Produtos RJ/MG", cabines: 1, fila: [
-    ["Gabriel", "cabine"], ["Gabriela", "ja"], ["Andreia", "fora"], ["Henrique", "ja"], ["Thalita", "ja"] ] },
+    ["Gabriel", "cabine"], ["Gabriela", "ja"], ["Andreia", "fora"], ["Thalita", "ja"], ["Michelly", "fila"] ] },
   { categoria: "Hapvida", cabines: 1, fila: [
     ["Maynara", "cabine"], ["Andreia", "fora"], ["Lucas", "ja"], ["Thalita", "ja"], ["Henrique", "ja"] ] }
 ];
